@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+<title id="title">SyncMotors</title><desc id="desc">Minimal dark automotive data infrastructure banner with a wireframe globe and red sync accent</desc>
+<defs>
+<radialGradient id="glow"><stop stop-color="#b93b3b" stop-opacity=".16"/><stop offset="1" stop-color="#0b0c0f" stop-opacity="0"/></radialGradient>
+<linearGradient id="edge" x1="0" x2="1"><stop stop-color="#b51d27"/><stop offset="1" stop-color="#ef555b"/></linearGradient>
+<clipPath id="globe"><circle cx="933" cy="210" r="151"/></clipPath>
+</defs>
+<rect width="1200" height="420" fill="#0b0c0f"/>
+<path d="M24 24h1152v372H24z" fill="none" stroke="#26282e"/>
+<circle cx="933" cy="210" r="255" fill="url(#glow)"/>
+<g stroke="#272b32" fill="none" stroke-width="1">
+<path d="M60 46v13M53 52h14M1144 363v13M1137 369h14"/>
+<path d="M61 355h310M61 360h140"/>
+</g>
+<g clip-path="url(#globe)" fill="none" stroke="#484d57" opacity=".8">
+<circle cx="933" cy="210" r="150" stroke="#636975"/>
+<ellipse cx="933" cy="210" rx="60" ry="150"/>
+<ellipse cx="933" cy="210" rx="112" ry="150"/>
+<path d="M782 210h302M792 157h282M793 263h280M830 104h207M830 316h207"/>
+<ellipse cx="933" cy="210" rx="151" ry="57"/>
+<ellipse cx="933" cy="210" rx="151" ry="111"/>
+</g>
+<path d="M784 246A152 152 0 0 1 1018 84" fill="none" stroke="url(#edge)" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1018" cy="84" r="6" fill="#ed454d"/>
+<circle cx="1082" cy="210" r="4" fill="#ed454d"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<circle cx="63" cy="83" r="6" fill="#e3464e"/><text x="81" y="88" fill="#b9bdc6" font-size="15" font-weight="700" letter-spacing="3">SYNC / CONNECTED</text>
+<text x="60" y="197" fill="#f3f4f6" font-size="67" font-weight="700" letter-spacing="-3">Sync<tspan fill="#e34b53">Motors</tspan></text>
+<text x="64" y="241" fill="#b1b6c0" font-size="22" letter-spacing=".7">Automotive data, connected.</text>
+<text x="64" y="290" fill="#777d89" font-size="15" letter-spacing="1.5">DATA APIS  /  INTEGRATIONS  /  SOFTWARE</text>
+<text x="64" y="379" fill="#8a8f99" font-size="13" letter-spacing="2">SYNCMOTORS.NET</text>
+<text x="1092" y="379" fill="#8a8f99" font-size="13" text-anchor="end" letter-spacing="1.2">01 / GLOBAL</text>
+</g></svg>
