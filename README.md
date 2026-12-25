@@ -1,62 +1,98 @@
 <div align="center">
 
-<img src="assets/03-api.webp" alt="SyncMotors — Global inventory. Always in sync." width="100%" />
+<a href="https://syncmotors.net/?utm_source=github&utm_medium=readme&utm_campaign=developer_acquisition">
+  <img src="assets/03-api.webp" alt="SyncMotors — Korean vehicle data and Encar API for developers" width="100%" />
+</a>
 
-**Vehicle data for dealers, importers and developers.**
+# SyncMotors — Automotive Vehicle Data API
 
-[Website](https://syncmotors.net/) · [Encar API](https://syncmotors.net/encar-api/) · [API documentation](https://syncmotors.net/docs/) · [Start a trial](https://syncmotors.net/#pricing)
+**Global inventory. Always in sync.**
+
+Korean used-car data, vehicle search and inventory integrations for developers, dealerships and importers.
+
+[**Get API access**](https://syncmotors.net/?utm_source=github&utm_medium=readme&utm_campaign=developer_acquisition) · [API documentation](https://syncmotors.net/docs/) · [Encar API](https://syncmotors.net/encar-api/)
 
 </div>
 
 ---
 
-## Automotive data infrastructure
+## Build with Korean vehicle data
 
-SyncMotors connects businesses to Korean used-car inventory, with structured vehicle information, inspection reports, insurance history and listing updates.
+SyncMotors is an independent automotive data platform for teams building car marketplaces, dealer websites, import portals and inventory management software.
 
-| Korean listings | Typical new-listing alert | Market monitoring |
-| :--- | :--- | :--- |
-| 200,000+ | ~10 minutes | 24/7 |
+Connect your application to Korean used-car inventory through the SyncMotors Encar API, with structured vehicle information and inventory updates. Spend more time on your product and less time building data integrations.
 
-## Products
+| Vehicle data | Inventory intelligence | Dealer solutions |
+| --- | --- | --- |
+| Vehicle listings and specifications | Availability and price changes | Branded storefronts |
+| Photos and configurable search filters | Inspection and insurance history | Telegram, WhatsApp and email alerts |
 
-| Product | Built for |
-| :--- | :--- |
-| [Encar API](https://syncmotors.net/encar-api/) | Developers integrating search, vehicle details and inventory changes into their own software. |
-| Dealer alerts | Teams receiving matching vehicles and price changes through Telegram, WhatsApp or email. |
-| Storefronts | Dealers and importers who need a branded, managed vehicle catalogue. |
+## Developer quick start
 
-## For developers
+1. **[Request API access](https://syncmotors.net/?utm_source=github&utm_medium=readme&utm_campaign=developer_acquisition)** — ask about the trial and the plan that fits your project.
+2. **[Read the developer documentation](https://syncmotors.net/docs/)** — confirm your base URL, authentication, endpoints and response fields.
+3. **Make your first request** — choose a documented vehicle search or vehicle detail endpoint.
+4. **Integrate** — connect your application to the API and handle pagination, rate limits, retries and inventory updates according to the documentation.
 
-- JSON vehicle data and configurable search filters
-- Inspection details and insurance claims
-- Listing availability and price changes
-- Vehicle specifications and checked power figures
-- A 14-day API trial
+### Make a request with cURL
 
-```http
-GET /api/vehicles/{id}
+Use a complete request URL and the authentication header specified in your SyncMotors documentation. These are configuration placeholders, not a published endpoint or authentication scheme.
+
+```bash
+curl --fail-with-body --silent --show-error \
+  --header "$SYNCMOTORS_AUTH_HEADER" \
+  "$SYNCMOTORS_REQUEST_URL"
 ```
 
-This route is shown on our website. Refer to the [API documentation](https://syncmotors.net/docs/) for the full request format, authentication and response schema.
+<sup>Keep API credentials on your server or in environment variables. Never commit your API key or expose it in browser-side code.</sup>
+
+The API can be integrated from Python, JavaScript / TypeScript, PHP, Rust or other HTTP-capable environments. The live documentation is the source of truth for supported endpoints and fields.
+
+## What you can build
+
+| Use case | Integration |
+| --- | --- |
+| Car marketplace | Vehicle search, filters and listing detail pages |
+| Dealership website | A searchable, branded inventory catalogue |
+| Vehicle import platform | Korean vehicle sourcing, specifications and history |
+| Inventory monitoring | Track listing availability and price changes |
+| Customer notifications | Matching vehicle alerts via supported channels |
 
 ## Market coverage
 
-| Market | Status |
-| :--- | :--- |
-| South Korea — Encar | Live |
+| Market | Availability |
+| --- | --- |
+| South Korea (Encar) | Live |
 | Japan | Planned |
 | United States | Planned |
 | Europe | Planned |
 
-## Work with us
+## FAQ
 
-Building an automotive marketplace, dealer platform or inventory integration?
+**Is SyncMotors an official Encar API?**  
+No. SyncMotors is independent and is not affiliated with Encar.
 
-[**Explore SyncMotors and request a trial →**](https://syncmotors.net/)
+**Can I integrate SyncMotors into my existing website or CRM?**  
+Yes. Contact us to discuss your stack, required vehicle data and integration requirements.
 
-This repository is our public developer-facing introduction, not a distribution of our commercial backend. SyncMotors is independent and is not affiliated with Encar.
+**Can I try the API before subscribing?**  
+Visit our website to check current trial availability, pricing and access requirements.
+
+**Is this repository the API source code?**  
+No. This repository is our public developer landing page. API access is provided separately; no commercial backend or private credentials are distributed here.
+
+## Let's build your next automotive project
+
+Tell us what you are building, your target market, expected inventory volume and the features you need.
+
+**[Request API access or discuss your integration](https://syncmotors.net/?utm_source=github&utm_medium=readme&utm_campaign=developer_acquisition)**
+
+[Website](https://syncmotors.net/) · [Developer documentation](https://syncmotors.net/docs/)
 
 ---
 
+<div align="center">
+
 <sub>SyncMotors · Global inventory. Always in sync.</sub>
+
+</div>
