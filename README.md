@@ -1,63 +1,62 @@
 <div align="center">
 
-<img src="assets/syncmotors-banner.svg" alt="SyncMotors — Automotive data infrastructure" width="100%" />
+<img src="assets/syncmotors-banner.svg" alt="SyncMotors — Global inventory. Always in sync." width="100%" />
 
-<br />
+**Vehicle data for dealers, importers and developers.**
 
-**Automotive data, connected.**
-
-Vehicle data APIs · Inventory integrations · Dealer platforms · Custom software
-
-<br />
-
-[**Website**](https://syncmotors.net/) &nbsp;·&nbsp; [**Explore services**](#what-we-build) &nbsp;·&nbsp; [**Work with us**](#work-with-us)
+[Website](https://syncmotors.net/) · [Encar API](https://syncmotors.net/encar-api/) · [API documentation](https://syncmotors.net/docs/) · [Start a trial](https://syncmotors.net/#pricing)
 
 </div>
 
 ---
 
-### Built for the way automotive businesses actually work.
+## Automotive data infrastructure
 
-**SyncMotors** is an independent automotive software and data integration project. We help dealerships, vehicle importers and developers connect vehicle information, streamline inventory operations and build practical tools around their workflows.
+SyncMotors connects businesses to Korean used-car inventory, with structured vehicle information, inspection reports, insurance history and listing updates.
 
-We focus on clean integrations, useful data, and software that fits the business — not the other way around.
+| Korean listings | Typical new-listing alert | Market monitoring |
+| :--- | :--- | :--- |
+| 200,000+ | ~10 minutes | 24/7 |
 
-### What we build
+## Products
 
-| Area | What it means for you |
+| Product | Built for |
 | :--- | :--- |
-| **Vehicle data APIs** | Integrate vehicle listings, specifications and source data into your platform. |
-| **Inventory feeds** | Structure, transform and sync inventory from multiple sources. |
-| **Advanced search & filtering** | Help customers find relevant vehicles using configurable filters. |
-| **Dealer dashboards** | Custom administration panels for inventory and operations. |
-| **Telegram experiences** | Bots and Mini Apps for browsing inventory and engaging customers. |
-| **White-label platforms** | Branded storefronts and tailored automotive software. |
+| [Encar API](https://syncmotors.net/encar-api/) | Developers integrating search, vehicle details and inventory changes into their own software. |
+| Dealer alerts | Teams receiving matching vehicles and price changes through Telegram, WhatsApp or email. |
+| Storefronts | Dealers and importers who need a branded, managed vehicle catalogue. |
 
-### How we think
+## For developers
 
-`01 / INTEGRATE` — Connect the vehicle sources and systems you actually use.
+- JSON vehicle data and configurable search filters
+- Inspection details and insurance claims
+- Listing availability and price changes
+- Vehicle specifications and checked power figures
+- A 14-day API trial
 
-`02 / NORMALIZE` — Turn fragmented inputs into consistent, useful records.
+```http
+GET /api/vehicles/{id}
+```
 
-`03 / DELIVER` — Make the data available through APIs, feeds and frontends.
+This route is shown on our website. Refer to the [API documentation](https://syncmotors.net/docs/) for the full request format, authentication and response schema.
 
-`04 / ADAPT` — Shape the solution around your dealership or product.
+## Market coverage
 
-### For developers
+| Market | Status |
+| :--- | :--- |
+| South Korea — Encar | Live |
+| Japan | Planned |
+| United States | Planned |
+| Europe | Planned |
 
-Building a vehicle marketplace, dealer website or automotive tool? We can discuss data feeds, API access, inventory structures and tailored integrations.
+## Work with us
 
-> **Repository note**  
-> This is SyncMotors' public company and developer-facing home on GitHub, **not** a published SDK, live API, or open-source distribution of our commercial backend. Endpoint specifications, credentials, pricing and service availability are provided directly as appropriate. Please don't treat the examples or services described here as a public API contract.
+Building an automotive marketplace, dealer platform or inventory integration?
 
-### Work with us
+[**Explore SyncMotors and request a trial →**](https://syncmotors.net/)
 
-Have an integration, dealership platform or API project in mind?
-
-**[Visit syncmotors.net →](https://syncmotors.net/)**
-
-Tell us what you're building, the data sources you need and how you want the output delivered. We'll take it from there.
+This repository is our public developer-facing introduction, not a distribution of our commercial backend. SyncMotors is independent and is not affiliated with Encar.
 
 ---
 
-<sub>SYNCmotors / automotive data & software · © 2026 SyncMotors</sub>
+<sub>SyncMotors · Global inventory. Always in sync.</sub>
