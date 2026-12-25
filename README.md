@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/syncmotors-banner.svg" alt="SyncMotors — Global inventory. Always in sync." width="100%" />
+<img src="assets/03-api.webp" alt="SyncMotors — Global inventory. Always in sync." width="100%" />
 
 **Vehicle data for dealers, importers and developers.**
 
