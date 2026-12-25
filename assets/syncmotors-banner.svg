@@ -24,10 +24,10 @@
 <circle cx="1018" cy="84" r="6" fill="#ed454d"/>
 <circle cx="1082" cy="210" r="4" fill="#ed454d"/>
 <g font-family="Arial, Helvetica, sans-serif">
-<circle cx="63" cy="83" r="6" fill="#e3464e"/><text x="81" y="88" fill="#b9bdc6" font-size="15" font-weight="700" letter-spacing="3">SYNC / CONNECTED</text>
+<circle cx="63" cy="83" r="6" fill="#e3464e"/><text x="81" y="88" fill="#b9bdc6" font-size="15" font-weight="700" letter-spacing="3">ENCAR / SOUTH KOREA</text>
 <text x="60" y="197" fill="#f3f4f6" font-size="67" font-weight="700" letter-spacing="-3">Sync<tspan fill="#e34b53">Motors</tspan></text>
-<text x="64" y="241" fill="#b1b6c0" font-size="22" letter-spacing=".7">Automotive data, connected.</text>
-<text x="64" y="290" fill="#777d89" font-size="15" letter-spacing="1.5">DATA APIS  /  INTEGRATIONS  /  SOFTWARE</text>
+<text x="64" y="241" fill="#b1b6c0" font-size="22" letter-spacing=".7">Global inventory. Always in sync.</text>
+<text x="64" y="290" fill="#777d89" font-size="15" letter-spacing="1.5">ENCAR API  /  ALERTS  /  STOREFRONTS</text>
 <text x="64" y="379" fill="#8a8f99" font-size="13" letter-spacing="2">SYNCMOTORS.NET</text>
 <text x="1092" y="379" fill="#8a8f99" font-size="13" text-anchor="end" letter-spacing="1.2">01 / GLOBAL</text>
 </g></svg>
