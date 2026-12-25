@@ -1,0 +1,102 @@
+{
+  "info": {
+    "name": "SyncMotors — Developer API",
+    "description": "Developer preview. Enter the exact HTTPS request URLs and authentication header from your SyncMotors API documentation. The collection does not assume endpoint paths, filters, response fields or authentication schemes. https://syncmotors.net/docs/",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {
+    "type": "apikey",
+    "apikey": [
+      {
+        "key": "key",
+        "value": "{{auth_header}}",
+        "type": "string"
+      },
+      {
+        "key": "value",
+        "value": "{{auth_value}}",
+        "type": "string"
+      },
+      {
+        "key": "in",
+        "value": "header",
+        "type": "string"
+      }
+    ]
+  },
+  "event": [
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          "pm.test('Successful HTTP response', function () {",
+          "  pm.expect(pm.response.code).to.be.within(200, 299);",
+          "});",
+          "pm.test('Response is JSON', function () {",
+          "  pm.response.json();",
+          "});"
+        ]
+      }
+    }
+  ],
+  "item": [
+    {
+      "name": "Vehicle search",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": "{{search_url}}",
+        "description": "Paste the complete documented search URL. Add documented filters as query parameters in Postman."
+      },
+      "response": [],
+      "protocolProfileBehavior": {
+        "followRedirects": false
+      }
+    },
+    {
+      "name": "Vehicle detail",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": "{{detail_url}}",
+        "description": "Paste the complete documented vehicle-detail URL including the actual vehicle identifier."
+      },
+      "response": [],
+      "protocolProfileBehavior": {
+        "followRedirects": false
+      }
+    },
+    {
+      "name": "Custom GET request",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": "{{request_url}}",
+        "description": "Paste another documented JSON GET endpoint."
+      },
+      "response": [],
+      "protocolProfileBehavior": {
+        "followRedirects": false
+      }
+    }
+  ]
+}

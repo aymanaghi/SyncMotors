@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "syncmotors"
+version = "0.1.0"
+description = "Configurable Python client for the SyncMotors automotive data API"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "SyncMotors"}]
+keywords = ["vehicle-data", "automotive", "encar", "api"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://syncmotors.net/"
+Documentation = "https://syncmotors.net/docs/"
+Repository = "https://github.com/aymanaghi/SyncMotors"
+
+[tool.setuptools.packages.find]
+where = ["src"]

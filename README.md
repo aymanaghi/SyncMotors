@@ -34,6 +34,21 @@ Connect your application to Korean used-car inventory through the SyncMotors Enc
 3. **Make your first request** — choose a documented vehicle search or vehicle detail endpoint.
 4. **Integrate** — connect your application to the API and handle pagination, rate limits, retries and inventory updates according to the documentation.
 
+### Developer tools
+
+| Tool | Get started |
+| --- | --- |
+| [Python SDK](python-sdk/) | Install a lightweight, configurable JSON client from this repository. |
+| [Postman collection](postman/) | Import the collection and empty environment to test documented API requests. |
+
+Both tools are developer previews. Configure the exact URLs and authentication header from your API documentation; live endpoint mappings have not yet been verified.
+
+```bash
+git clone https://github.com/aymanaghi/SyncMotors.git
+cd SyncMotors
+python -m pip install ./python-sdk
+```
+
 ### Make a request with cURL
 
 Use a complete request URL and the authentication header specified in your SyncMotors documentation. These are configuration placeholders, not a published endpoint or authentication scheme.
@@ -79,7 +94,7 @@ Yes. Contact us to discuss your stack, required vehicle data and integration req
 Visit our website to check current trial availability, pricing and access requirements.
 
 **Is this repository the API source code?**  
-No. This repository is our public developer landing page. API access is provided separately; no commercial backend or private credentials are distributed here.
+No. This repository contains our public developer landing page and integration tools. API access is provided separately; no commercial backend or private credentials are distributed here.
 
 ## Let's build your next automotive project
 
